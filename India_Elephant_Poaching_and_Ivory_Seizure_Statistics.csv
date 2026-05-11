@@ -1,0 +1,140 @@
+Year,Animal,Category,Value,unit
+2007,Elephant,Poaching Cases,25,count
+2007,Elephant,Weight,190,kg
+2007,Elephant,Ivory Pieces,7,count
+2007,Elephant,Tusks,5,count
+2007,Elephant,Tusk Pieces,10,count
+2007,Elephant,Ivory Idol,1,count
+2008,Elephant,Poaching Cases,30,count
+2008,Elephant,Weight,181.9,count
+2008,Elephant,Tusk,10,count
+2008,Elephant,Ivory Pieces And Other Articles,10,count
+2008,Elephant,Ivory Bangles,75,count
+2008,Elephant,Molar Teeth,10,kg
+2009,Elephant,Poaching Cases,34,count
+2009,Elephant,Weight,344,count
+2009,Elephant,Tusks,17,count
+2009,Elephant,Ivory Pieces,10,count
+2010,Elephant,Poaching Cases,37,count
+2010,Elephant,Ivory,196,kg
+2010,Elephant,Tusks,22,count
+2010,Elephant,Ivory Pieces,3,count
+2010,Elephant,Ivory Idols,5,count
+2010,Elephant,Ivory Necklace,1,count
+2010,Elephant,Bone,1,kg
+2011,Elephant,Poaching Cases,32,count
+2011,Elephant,Ivory,92,kg
+2011,Elephant,Tusks,14,count
+2011,Elephant,Ivory Idols,7,count
+2011,Elephant,Ivory Pieces,9,count
+2011,Elephant,Ivory Box,1,count
+2011,Elephant,Foot,1,count
+2012,Elephant,Poaching Cases,42,count
+2012,Elephant,Ivory,216,kg
+2012,Elephant,Tusks,14,count
+2012,Elephant,Ivory Piece,3,count
+2012,Elephant,Ivory Idol,1,count
+2013,Elephant,Poaching Cases,38,count
+2013,Elephant,Ivory,161,kg
+2013,Elephant,Tusks,17,count
+2013,Elephant,Tushes,2,count
+2013,Elephant,Ivory Pieces,7,count
+2014,Elephant,Poaching Cases,22,count
+2014,Elephant,Ivory,48,kg
+2014,Elephant,Tusks,40,count
+2014,Elephant,Tushes,5,count
+2014,Elephant,Ivory Articles,21,count
+2015,Elephant,Poaching Cases,41,count
+2015,Elephant,Ivory,615,kg
+2015,Elephant,Tusks,14,count
+2015,Elephant,Ivory Pieces,7,count
+2015,Elephant,Ivory Idols,12,count
+2008,Rhinoceros,Poaching Cases,13,count
+2008,Rhinoceros,Horn,5,count
+2008,Rhinoceros,Jaws,2,count
+2009,Rhinoceros,Poaching Cases,17,count
+2009,Rhinoceros,Horns,4,count
+2009,Rhinoceros,Bone,25,kg
+2009,Rhinoceros,Skin,6,kg
+2010,Rhinoceros,Poaching Cases,7,count
+2010,Rhinoceros,Horns,4,count
+2010,Rhinoceros,Skin,20,kg
+2011,Rhinoceros,Poaching Cases,14,count
+2011,Rhinoceros,Horns,2,count
+2012,Rhinoceros,Poaching Cases,25,count
+2012,Rhinoceros,Horns,3,count
+2013,Rhinoceros,Poaching Cases,41,count
+2013,Rhinoceros,Suspected Horns,2,count
+2014,Rhinoceros,Poaching Cases,35,count
+2014,Rhinoceros,Suspected Horns,3,count
+2015,Rhinoceros,Poaching Cases,24,count
+2015,Rhinoceros,Horns,2,count
+2015,Rhinoceros,Suspected Horns,5,count
+2008,FreshWater Turtles,Poaching Cases,,count
+2008,FreshWater Turtles,Turtles,5569,count
+2008,FreshWater Turtles,Turtles,5200,kg
+2009,FreshWater Turtles,Poaching Cases,,count
+2009,FreshWater Turtles,Turtles,14585,count
+2009,FreshWater Turtles,Carapaces,109,count
+2010,FreshWater Turtles,Poaching Cases,,count
+2010,FreshWater Turtles,Turtles,5271,count
+2010,FreshWater Turtles,Turtles,420,kg
+2010,FreshWater Turtles,Carapaces,13,count
+2011,FreshWater Turtles,Poaching Cases,,count
+2011,FreshWater Turtles,Turtles,5353,count
+2011,FreshWater Turtles,Carapaces,10,kg
+2012,FreshWater Turtles,Poaching Cases,,count
+2012,FreshWater Turtles,Turtles,"11,596",count
+2012,FreshWater Turtles,Turtles,810,kg
+2012,FreshWater Turtles,Carapaces,67,count
+2012,FreshWater Turtles,Meat,30,kg
+2013,FreshWater Turtles,Poaching Cases,,count
+2013,FreshWater Turtles,Turtles,31814.00,count
+2013,FreshWater Turtles,Carcasses,5,count
+2013,FreshWater Turtles,Specimen,1,count
+2014,FreshWater Turtles,Poaching Cases,,count
+2014,FreshWater Turtles,Turtles,"11,688",count
+2014,FreshWater Turtles,Turtles,5000,kg
+2014,FreshWater Turtles,Carcass,1,count
+2014,FreshWater Turtles,Meat,25,kg
+2015,FreshWater Turtles,Poaching Cases,,count
+2015,FreshWater Turtles,Turtles,9396,count
+2015,FreshWater Turtles,Of Carapaces,20,kg
+2009,Pangolin,Poaching Cases,,count
+2009,Pangolin,Scales,512.3,kg
+2009,Pangolin,Individual Pieces Of Scales,1427,count
+2009,Pangolin,Skin,1,count
+2010,Pangolin,Poaching Cases,,count
+2010,Pangolin,Scales,1453.98,kg
+2010,Pangolin,Meat,2,kg
+2010,Pangolin,Live Pangolin,1,count
+2011,Pangolin,Poaching Cases,,count
+2011,Pangolin,Scales,1138.1,kg
+2011,Pangolin,Individual Pieces Of Scales,1800,count
+2011,Pangolin,Live Pangolin,1,count
+2012,Pangolin,Poaching Cases,1,count
+2012,Pangolin,Scales,513,kg
+2013,Pangolin,Poaching Cases,2,count
+2013,Pangolin,Scales,375.5,kg
+2014,Pangolin,Poaching Cases,,count
+2014,Pangolin,Scales,128.3,kg
+2014,Pangolin,Live Pangolin,1,count
+2015,Pangolin,Poaching Cases,,count
+2015,Pangolin,Scales,357.17,kg
+2015,Pangolin,Live Pangolin,2,count
+2008,Star Tortoises,Poaching Cases,,count
+2008,Star Tortoises,Live Star Tortoises,1786,count
+2009,Star Tortoises,Poaching Cases,,count
+2009,Star Tortoises,Live Star Tortoises,1508,count
+2010,Star Tortoises,Poaching Cases,,count
+2010,Star Tortoises,Live Star Tortoises,1366,count
+2011,Star Tortoises,Poaching Cases,,count
+2011,Star Tortoises,Live Star Tortoises,17,count
+2012,Star Tortoises,Poaching Cases,,count
+2012,Star Tortoises,Live Star Tortoises,1968,count
+2013,Star Tortoises,Poaching Cases,,count
+2013,Star Tortoises,Live Star Tortoises,1059,count
+2014,Star Tortoises,Poaching Cases,,count
+2014,Star Tortoises,Live Star Tortoises,1710,count
+2015,Star Tortoises,Poaching Cases,,count
+2015,Star Tortoises,Live Star Tortoises,1986,count
